@@ -543,8 +543,9 @@ html[data-theme="light"] .navbar .navbar-toggler-icon {
   cursor: pointer;
 }
 
-#theme-toggle svg {
+#theme-toggle .fa-solid {
   display: block;
+  font-size: 1.25em;
 }
 
 /**
