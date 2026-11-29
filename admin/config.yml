@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: rafayet-git/hos.sh
+  branch: main
+  base_url: https://sveltia-cms-auth-1.rafayet-extras.workers.dev/
+
+media_folder: /assets
+public_folder: /assets
+
+collections:
+  - name: posts
+    label: Posts
+    folder: /_posts
+    media_folder: /assets/posts
+    public_folder: /assets/posts
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    identifier_field: title
+    table_columns: [title, date]
+    sortable_fields:
+      fields: [date]
+      default:
+        field: date
+        direction: descending
+    fields:
+      - { name: layout, widget: hidden, default: post }
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Publish Date, widget: datetime, type: date, format: YYYY-MM-DD }
+      - { name: tags, label: Tags, widget: string, hint: Separate by spaces, required: false }
+      - { name: body, label: Body, widget: markdown }
+      - { name: mathjax, label: Enable MathJax, widget: boolean, default: false, required: false }
+      - { name: mermaid, label: Enable Mermaid, widget: boolean, default: false, required: false }
