@@ -623,6 +623,33 @@ div.highlighter-rouge {
   }
 }
 
+
+/**
+ * Inline syntax highlighting
+ */
+code.highlighter-rouge {
+  .c, .cm, .c1, .cs, .cp, .cpf { color: var(--ctp-overlay); font-style: italic; }
+  .err, .gr, .gt { color: var(--ctp-red); background: transparent; }
+  .k, .kc, .kd, .kn, .kp, .kr, .ow { color: var(--ctp-mauve); }
+  .kt { color: var(--ctp-yellow); }
+  .o { color: var(--ctp-sky); }
+  .p { color: var(--ctp-subtext); }
+  .n, .nx, .py { color: var(--syntax-text-color); }
+  .na { color: var(--ctp-blue); }
+  .nb, .bp { color: var(--ctp-red); }
+  .nc, .nn, .nl { color: var(--ctp-yellow); }
+  .no, .nd { color: var(--ctp-peach); }
+  .ni { color: var(--ctp-pink); }
+  .ne { color: var(--ctp-peach); }
+  .nf, .fm { color: var(--ctp-blue); }
+  .nt { color: var(--ctp-red); }
+  .nv, .vc, .vg, .vi, .vm { color: var(--ctp-rosewater); }
+  .m, .mb, .mf, .mh, .mi, .mo, .il { color: var(--ctp-peach); }
+  .s, .sa, .sb, .sc, .dl, .sd, .s2, .sh, .sx, .s1 { color: var(--ctp-green); }
+  .se, .si { color: var(--ctp-pink); }
+  .sr, .ss { color: var(--ctp-teal); }
+}
+
 /**
  * Syntax highlighting styles
  */
