@@ -1,7 +1,7 @@
 // Give each code block a header bar with the language name and a copy button.
 document.querySelectorAll('div.highlighter-rouge').forEach(function (el) {
   var m = el.className.match(/language-(\S+)/);
-  var lang = m && m[1] !== 'text' && m[1] !== 'plaintext' ? m[1] : '';
+  var lang = m && !['plain', 'text', 'plaintext'].includes(m[1]) ? m[1] : '';
 
   var header = document.createElement('div');
   header.className = 'code-header';
