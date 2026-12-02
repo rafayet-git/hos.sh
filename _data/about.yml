@@ -245,7 +245,7 @@
         - name: Software Engineering (CSCI 405)
           link: https://khatchad.commons.gc.cuny.edu/teaching/csci-40500-77100-fa-26/
           semester: 2026 Fall
-        - name: Data Base Management (CSCI 435)
+        - name: Database Management (CSCI 435)
           link: https://hunter-undergraduate.catalog.cuny.edu/courses/0246071/general-aoYks
           semester: 2026 Spring
         - name: Capstone (CSCI 499)
@@ -303,14 +303,17 @@
           semester: 2023 Fall
     - name: Codepath
       courses:
+        - name: AI Open Source Capstone
+          completion_date: November 2026
+          link: https://courses.codepath.org/snippets/ai301/syllabus
         - name: Applications of AI Engineering
           completion_date: August 2026
-          link: https://www.codepath.org/courses/applied-ai-engineering
+          link: https://courses.codepath.org/snippets/ai201/syllabus
         - name: Advanced Technical Interview Prep
           completion_date: August 2024
-          link: https://www.codepath.org/courses/tech-interview-prep
+          link: https://courses.codepath.org/snippets/tip103/syllabus
         - name: Intermediate Cybersecurity
           completion_date: April 2024
-          link: https://www.codepath.org/courses/cybersecurity
+          link: https://courses.codepath.org/snippets/cyb102/syllabus
 - category: Contact
   phone: "+1 (973)-556-7443"
