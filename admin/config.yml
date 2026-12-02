@@ -31,3 +31,30 @@ collections:
       - { name: body, label: Body, widget: markdown }
       - { name: mathjax, label: Enable MathJax, widget: boolean, default: false, required: false }
       - { name: mermaid, label: Enable Mermaid, widget: boolean, default: false, required: false }
+
+  - name: pages
+    label: Pages
+    folder: /pages
+    slug: '{{slug}}'
+    fields:
+      - { label: Layout, name: layout, widget: select, options: [default, page], default: page }
+      - { label: Title, name: title, widget: string }
+      - { label: Permalink, name: permalink, widget: string }
+      - { label: Body, name: body, widget: markdown }
+
+  - name: data
+    label: Data
+    editor:
+      preview: false
+    files:
+      - name: about
+        label: About
+        file: /_data/about.yml
+        format: raw
+        fields:
+          - name: body
+            label: about.yml
+            widget: code
+            output_code_only: true
+            allow_language_selection: false
+            default_language: yaml
